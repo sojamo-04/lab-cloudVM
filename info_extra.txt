@@ -1,0 +1,8 @@
+Respecto al último apartado pedido de la actividad extra de este 
+laboratorio, he intentado cambiar las reglas del firewall y no he podido 
+realizarlo por falta de permisos.
+
+El error emergente al intentar cambiar el firewall es el siguiente:
+ERROR: 
+(gcloud.compute.firewall-rules.create) Could not fetch resource:
+- Required 'compute.firewalls.create' permission
